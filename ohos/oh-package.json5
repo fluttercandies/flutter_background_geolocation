@@ -1,0 +1,9 @@
+{
+  "name": "background_geolocation",
+  "version": "1.0.0",
+  "description": "Open-source cross-platform background geolocation & geofencing plugin for OpenHarmony Flutter.",
+  "main": "index.ets",
+  "author": "CyJay",
+  "license": "MIT",
+  "dependencies": {}
+}

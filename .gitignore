@@ -1,0 +1,17 @@
+.DS_Store
+.dart_tool/
+.idea/
+.packages
+.pub/
+.gradle/
+.build/
+*.iml
+flutter_*.log
+pubspec.lock
+build/
+doc/
+tmp/
+ios/.generated/
+example/android/key.properties
+example/ohos/.sign/
+ohos/.sign/

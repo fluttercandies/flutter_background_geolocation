@@ -1,0 +1,29 @@
+PODS:
+  - background_geolocation (1.0.0):
+    - Flutter
+  - Flutter (1.0.0)
+  - shared_preferences_foundation (0.0.1):
+    - Flutter
+    - FlutterMacOS
+
+DEPENDENCIES:
+  - background_geolocation (from `.symlinks/plugins/background_geolocation/ios`)
+  - Flutter (from `Flutter`)
+  - shared_preferences_foundation (from `.symlinks/plugins/shared_preferences_foundation/darwin`)
+
+EXTERNAL SOURCES:
+  background_geolocation:
+    :path: ".symlinks/plugins/background_geolocation/ios"
+  Flutter:
+    :path: Flutter
+  shared_preferences_foundation:
+    :path: ".symlinks/plugins/shared_preferences_foundation/darwin"
+
+SPEC CHECKSUMS:
+  background_geolocation: 0f7714afd1cb4448b01510301375222c8bacdcdd
+  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
+  shared_preferences_foundation: 7036424c3d8ec98dfe75ff1667cb0cd531ec82bb
+
+PODFILE CHECKSUM: 52f307a50910a26b6208a471c39b40d1593a5700
+
+COCOAPODS: 1.16.2

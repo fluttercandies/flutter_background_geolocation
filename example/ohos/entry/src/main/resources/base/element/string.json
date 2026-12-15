@@ -1,0 +1,28 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "开源后台定位插件示例模块"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "开源后台定位示例入口"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "开源后台定位"
+    },
+    {
+      "name": "location_reason",
+      "value": "用于在前台和后台持续记录位置轨迹与地理围栏状态"
+    },
+    {
+      "name": "bg_location_reason",
+      "value": "用于在应用退至后台后继续保持定位跟踪与地理围栏监听"
+    },
+    {
+      "name": "motion_reason",
+      "value": "用于识别移动与静止状态以降低后台定位功耗"
+    }
+  ]
+}

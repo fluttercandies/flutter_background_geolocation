@@ -1,0 +1,65 @@
+group 'com.fluttercandies.background_geolocation'
+version '1.0.0'
+
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.13.2'
+    }
+}
+
+rootProject.allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+apply plugin: 'com.android.library'
+
+def DEFAULT_COMPILE_SDK_VERSION            = 35
+def DEFAULT_PLAY_SERVICES_LOCATION_VERSION = "21.3.0"
+def DEFAULT_OK_HTTP_VERSION                = "4.12.0"
+def DEFAULT_WORK_VERSION                   = "2.9.0"
+
+def safeExtGet(prop, fallback) {
+    rootProject.ext.has(prop) ? rootProject.ext.get(prop) : fallback
+}
+
+android {
+    if (project.android.hasProperty("namespace")) {
+        namespace("com.fluttercandies.background_geolocation")
+    }
+    compileSdkVersion safeExtGet('compileSdkVersion', DEFAULT_COMPILE_SDK_VERSION)
+
+    defaultConfig {
+        minSdkVersion 24
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        consumerProguardFiles 'proguard-rules.pro'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+    lintOptions {
+        disable 'InvalidPackage'
+    }
+}
+
+dependencies {
+    def playServicesLocationVersion = safeExtGet('playServicesLocationVersion', DEFAULT_PLAY_SERVICES_LOCATION_VERSION)
+    def okHttpVersion = safeExtGet('okHttpVersion', DEFAULT_OK_HTTP_VERSION)
+    def workVersion = safeExtGet('workVersion', DEFAULT_WORK_VERSION)
+
+    implementation "com.google.android.gms:play-services-location:$playServicesLocationVersion"
+    implementation "com.squareup.okhttp3:okhttp:$okHttpVersion"
+    implementation "androidx.annotation:annotation:1.8.2"
+    implementation "androidx.core:core:1.13.1"
+    implementation "androidx.work:work-runtime:$workVersion"
+    implementation "org.greenrobot:eventbus:3.3.1"
+
+    testImplementation "junit:junit:4.13.2"
+}
