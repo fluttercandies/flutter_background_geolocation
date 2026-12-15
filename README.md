@@ -68,8 +68,9 @@ Future<void> initLocation() async {
 }
 ```
 
-## 平台配置指南
+## 平台配置与协议文档
 
 - **OpenHarmony（鸿蒙）接入指南**：详见 [help/INSTALL-OHOS.md](help/INSTALL-OHOS.md)。
+- **后端接口对接规范（HTTP 上报 / Token 刷新 / JSON RPC）**：详见 [help/HTTP-PROTOCOL.md](help/HTTP-PROTOCOL.md)。
 - **Android**：插件已自动声明定位、后台定位、前台服务与开机广播权限。
 - **iOS**：请在宿主工程 `Info.plist` 中配置 `NSLocationWhenInUseUsageDescription`、`NSLocationAlwaysAndWhenInUseUsageDescription`、`NSMotionUsageDescription` 以及 `UIBackgroundModes` -> `location`。
